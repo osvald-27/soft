@@ -1,5 +1,5 @@
 {
-  "name": "software-development-tool-project-group-9",
+  "name": "soft",
   "version": "1.0.0",
   "description": "",
   "main": "db.js",
@@ -9,14 +9,21 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mawohemile766-source/SOFTWARE-DEVELOPMENT-TOOL-PROJECT-GROUP-9.git"
+    "url": "git+https://github.com/osvald-27/soft.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/mawohemile766-source/SOFTWARE-DEVELOPMENT-TOOL-PROJECT-GROUP-9/issues"
+    "url": "https://github.com/osvald-27/soft/issues"
   },
-  "homepage": "https://github.com/mawohemile766-source/SOFTWARE-DEVELOPMENT-TOOL-PROJECT-GROUP-9#readme"
+  "homepage": "https://github.com/osvald-27/soft#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.15.3"
+  }
 }
